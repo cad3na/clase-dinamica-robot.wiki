@@ -4,7 +4,7 @@ La manera mas fácil de instalarlo es por medio de la distribución para desarro
 
 ![pantalla](./screen_python_3.png)
 
-## Instalación
+# Instalación
 
 1. Descarga el paquete de instalación.
 2. Sigue las instrucciones en la pantalla.
@@ -15,3 +15,9 @@ Para la instalación de la librería de control tienes que abrir la terminal o S
 Para instalar la utilidad de creacion de imagenes Imagemagick, tienes que descargar el siguiente [archivo](http://www.imagemagick.org/download/binaries/ImageMagick-6.9.2-1-Q16-x64-dll.exe), ejecutar el archivo y seguir las instrucciones del instalador.
 
 Para instalar la librería de pruebas hay que abrir Simbolo de sistema en Windows y ejecutar el comando ```conda install nose```.
+
+# Uso del software
+
+En ambientes gráficos de Windows o Mac tan solo se tiene que hacer doble clic en el icono creado por el instalador de Jupyter Notebook.
+
+Si lo tuyo es usar la terminal el comando para abrir el notebook es ```jupyter notebook```.
