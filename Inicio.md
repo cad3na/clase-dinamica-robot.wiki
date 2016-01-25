@@ -1,0 +1,1 @@
+Bienvenido al wiki de las prácticas de la clase de Dinámica del robot.
