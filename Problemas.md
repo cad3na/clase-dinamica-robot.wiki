@@ -9,3 +9,11 @@ Puede que justo despues de la instalación no tengas la ultima versión de Jupyt
 5. Da un Enter adicional cuando te pregunte si quieres actualizar los paquetes necesarios.
 
 Con esto obtendrás las versiones mas actuales disponibles del software.
+
+Tambien es posible que el ejecutable de imagemagick no este disponible para el interprete de python por default, para esto tienes que:
+
+1. Localizar la carpeta de utilidades dentro del repositorio de la clase.
+2. Abrir el notebook ```Parche Imagemagick.ipynb```.
+3. Ejecutar el notebook completo, en el orden adecuado.
+
+Con esto deberá quedar registrado el lugar de instalación de imagemagick para la librería de graficación matplotlib.
