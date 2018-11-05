@@ -1,8 +1,12 @@
 Las prácticas de la clase requieren que se tenga instalado el ambiente de desarrollo de Jupyter.
 
-La manera mas fácil de instalarlo es por medio de la distribución para desarrollo cientifico Anaconda, distribuida libremente en la siguiente [página](http://continuum.io/downloads#34) (asegurate de descargar la versión de Anaconda que tiene Python 3.4 o 3.5).
+La manera mas fácil de instalarlo es por medio de la distribución para desarrollo cientifico Anaconda, distribuida libremente en la siguiente [página](https://www.anaconda.com/download/) o bien buscando **anaconda python** en Google:
 
-![pantalla](./screen_python_3.png)
+![pantalla1](./screen_google.png)
+
+> Asegurate de descargar la versión de Anaconda que tiene Python 3.4 o 3.5).
+
+![pantalla2](./screen_python_3.png)
 
 # Instalación
 
@@ -10,14 +14,16 @@ La manera mas fácil de instalarlo es por medio de la distribución para desarro
 2. Sigue las instrucciones en la pantalla.
 3. Disfruta!
 
-Para la instalación de la librería de control tienes que abrir la terminal o Simbolo del sistema en Windows al hacer clic en la tecla de Windows y escribir ```cmd``` y dar clic en la tecla Enter. Una vez en simbolo de sistema o terminal ejecutar el comando ```pip install control```.
+Para la instalación de los siguientes paquetes es recomendable actualizar todos los programas instalados por Anaconda, esto se puede hacer con un par de comandos; primero se abre el programa Anaconda prompt, instalado por Anaconda, y despues se teclea el comando ```conda update conda```. Una vez que haya terminado de calcular los cambios (si son necesarios), preguntará si se desean actualizar algunos programas, tan solo hay que teclear Enter para decir que si. Cuando se termine de actualizar ```conda```, se actualiza el resto de los programas por medio del comando ```conda update --all```.
 
-Para instalar la utilidad de creacion de imagenes Imagemagick, tienes que descargar el archivo de instalacion de esta [página](http://www.imagemagick.org/script/binary-releases.php), ejecutar el archivo y seguir las instrucciones del instalador.
+Para instalar ```nodejs```, necesario para algunos de los programas, se ejecuta el comando ```conda install nodejs```.
 
-Para instalar la librería de pruebas hay que abrir Simbolo de sistema en Windows y ejecutar el comando ```conda install nose```.
+Para instalar la libreria de control, ejecutar el comando ```pip install control```.
+
+Para instalar la libreria de widgets interactivos, ejecutar el comando ```conda install -c conda-forge ipywidgets``` y una vez que termine, ```jupyter labextension install @jupyter-widgets/jupyterlab-manager```.
+
+Para instalar la libreria de graficación interactiva, ejecutar el comando ```conda install -c conda-forge ipympl``` y una vez que termina, ```jupyter labextension install jupyter-matplotlib```.
 
 # Uso del software
 
-En ambientes gráficos de Windows o Mac tan solo se tiene que hacer doble clic en el icono creado por el instalador de Jupyter Notebook.
-
-Si lo tuyo es usar la terminal el comando para abrir el notebook es ```jupyter notebook```.
+Para abrir el ambiente de desarrollo Jupyter Lab, es necesario abrir el programa Anaconda prompt y teclear el comando ```jupyter lab```.
